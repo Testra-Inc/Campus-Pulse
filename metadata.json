@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse",
+  "description": "AI-powered university social hub with spatial study rooms, anonymous lounge, and campus forum",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

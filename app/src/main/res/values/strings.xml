@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CampusPulse</string>
+    <string name="tagline">Verified university pulse — spatial study, anonymous banter, and campus hive mind.</string>
+    <string name="nav_study_rooms">Study</string>
+    <string name="nav_spill_tea">Tea Lounge</string>
+    <string name="nav_campus_feed">Feed</string>
+    <string name="action_enter_demo">Enter as Demo Student</string>
+    <string name="action_verify_email">Verify University Email</string>
+    <string name="action_reset_demo">Reset Demo</string>
+    <string name="hint_edu_email">you@university.edu or .ac.in</string>
+    <string name="error_invalid_university_email">Please use a valid .edu or .ac.in university email.</string>
+    <string name="hint_hive_mind_search">Ask Hive Mind anything about campus...</string>
+    <string name="action_ask_tutor">Ask @tutor</string>
+    <string name="action_study_notes">Study Notes</string>
+    <string name="action_catch_me_up">Catch Me Up (TL;DR)</string>
+    <string name="action_simulate_peer">Simulate Peer</string>
+    <string name="action_new_post">New Post</string>
+    <string name="label_shield_verified">Shield Verified</string>
+    <string name="label_ai_scanning">Gemini AI Shield scanning...</string>
+    <string name="label_command_palette">Command Palette</string>
+</resources>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "17870358943",
+    "firebase_url": "https://tablet-eckd.firebaseio.com",
+    "project_id": "tablet-eckd",
+    "storage_bucket": "tablet-eckd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17870358943:android:3d8d4c48eaea34414715aa",
+        "android_client_info": {
+          "package_name": "com.aistudio.campuspulse.vxqrkm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17870358943-ah35g7suj2sauur1ca82mccm19nb7dlo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOYOwFlqEA4ksg4v-Ei8i-zIzdsu2M0ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17870358943-ah35g7suj2sauur1ca82mccm19nb7dlo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "17870358943-67o13c72fc5a94bfaj10d10c15r3gnlk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "Tapan.Inc",
+                "app_store_id": "185833"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
